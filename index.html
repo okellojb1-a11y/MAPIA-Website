@@ -35,14 +35,13 @@ header {
   flex-wrap: wrap;
 }
 
-.logo {
-  font-size: 28px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.logo span {
-  color: #42bd70;
+.logo img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 3px;
 }
 
 nav a {
@@ -168,8 +167,7 @@ footer span {
 <body>
 
 <header>
-  <div class="logo">MAPIA<span>.</span></div>
-  <nav>
+<div class="logo"><img src="logo.png" alt="MAPIA Logo"><span>MAPIA<span>.</span></span></div>
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#programmes">Programmes</a>
@@ -191,6 +189,7 @@ footer span {
 
 <section class="about" id="about">
   <h2>About MAPIA</h2>
+  <div style="text-align:center;"><img src="logo.png" alt="MAPIA Logo" style="width:120px; height:120px; object-fit:contain; background:white; border-radius:50%; padding:5px;"></div>
   <p>
     MAPIA is an organisation committed to promoting
     community development, poverty reduction,
@@ -254,11 +253,9 @@ footer span {
     strengthen communities and contribute to a
     poverty-free Africa.
   </p>
-  <a href="#contact" class="button">Partner With MAPIA</a>
+  <a href="https://wa.me/256781098974?text=Hello%20MAPIA%2C%20I%20want%20to%20donate%20or%20partner%20with%20you" class="button">Partner With MAPIA</a>
   <p>
-    Donation information will be published once
-    official payment channels have been verified.
-  </p>
+    <p style="text-align:center; font-weight:700; color:#0a3d6b; margin-top:15px;">To Donate, send Mobile Money to:<br>MTN: 0781098974<br>Airtel: 0745323484<br><span style="font-weight:400; font-size:14px; color:#333;">Then send your screenshot to WhatsApp 0781098974 for confirmation.</span></p>
 </section>
 
 <section class="contact" id="contact">
@@ -268,18 +265,18 @@ footer span {
     our mission? We welcome communication from
     individuals and organisations.
   </p>
-  <p><strong>Email:</strong> Official contact details coming soon.</p>
-  <p><strong>Location:</strong> Uganda, East Africa</p>
-</section>
-
+  <p><strong>Email:</strong> mapiaafrica01@gmail.com</p>
+<p><strong>Telephone:</strong> +256781098974</p>
+<p><strong>Location:</strong> Paidha Town Council, Zombo District, Northern Uganda</p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/256781098974">Chat on WhatsApp</a></p>
 </main>
 
 <footer>
-  <p><strong>MAPIA</strong></p>
-  <p>Together for Poverty Free Africa</p>
+<div style="display:flex; align-items:center; gap:10px;"><div style="width:48px; height:48px; background:#0a7a42; border-radius:12px; display:flex; align-items:center; justify-content:center; overflow:hidden; flex-shrink:0;"><img src="logo.png" alt="MAPIA Logo" style="width:38px; height:38px; object-fit:contain;"></div><div style="line-height:1.1;"><div style="font-size:24px; font-weight:800; color:white;">MAPIA</div><div style="font-size:9px; font-weight:700; color:#a3e635; letter-spacing:1px;">TOGETHER FOR A POVERTY-FREE AFRICA</div></div></div>
   <p>&copy; 2026 MAPIA. All rights reserved.</p>
   <p><span>Building a better future together.</span></p>
 </footer>
 
 </body>
 </html>
+
